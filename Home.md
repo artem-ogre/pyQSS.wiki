@@ -1,3 +1,4 @@
+![](http://s21.postimg.org/a0e6dzljr/Py_QSS.png)
 Welcome to the pyQSS wiki!
 
 **pyQSS** is a simple python script which allows embedding **Python code in Qt Style Sheets** (QSS) files in order to make them easier to maintain, keep consistent and dynamic.
